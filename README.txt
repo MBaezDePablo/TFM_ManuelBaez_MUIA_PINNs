@@ -1,14 +1,27 @@
 ================================================================================
-Redes Neuronales Físicamente Informadas para el Modelado de Deformaciones Volcánicas: Viabilidad y Limitaciones
-Trabajo Fin de Master (MUIA) - Manuel Báez de Pablo
+Redes Neuronales Físicamente Informadas para el Modelado de Deformaciones
+Volcánicas: Viabilidad y Limitaciones
+Trabajo Fin de Máster (MUIA UPM)
+Autor: Manuel Báez de Pablo
 ================================================================================
-Código fuente del trabajo: (pegar url de archivo digital UPM)
 
+Este repositorio contiene el código fuente utilizado para reproducir los
+experimentos descritos en el Trabajo Fin de Máster "Redes Neuronales
+Físicamente Informadas para el Modelado de Deformaciones Volcánicas:
+Viabilidad y Limitaciones".
+
+La organización de las carpetas reproduce la estructura de los casos de estudio
+presentados en la memoria. Todos los experimentos están implementados como
+cuadernos de Jupyter (.ipynb), excepto el marco de pruebas automáticas del
+Caso 2.2, desarrollado mediante scripts de Python (.py).
+
+Los archivos de referencia de la solución analítica de McTigue utilizados para
+la validación y comparación de las PINNs se incluyen en el propio repositorio.
 --------------------------------------------------------------------------------
 ESTRUCTURA DE CARPETAS
 --------------------------------------------------------------------------------
 
-Codigo_subir/
+Repositorio/
 |-- Caso1/
 |   |-- Caso1_4capas.ipynb
 |   `-- Caso1_2Capas.ipynb
@@ -39,10 +52,26 @@ Codigo_subir/
         |
         `-- ux_*.txt, uz_*.txt   (4 ficheros de referencia)
 
+--------------------------------------------------------------------------------
+DEPENDENCIAS DE SOFTWARE
+--------------------------------------------------------------------------------
 
+Todos los experimentos se realizaron en Python 3.11 con las siguientes
+bibliotecas principales:
+
+Biblioteca                  Versión     Uso
+---------------------------------------------------------------------------
+TensorFlow                  2.20.0      Construcción y entrenamiento de la PINN
+TensorFlow Probability      0.25.0      Optimización mediante L-BFGS
+NumPy                       1.26.4      Manipulación de arrays y operaciones numéricas
+SciPy                       1.16.3      Optimización numérica mediante L-BFGS
+Matplotlib                  3.10.7      Visualización de resultados
 --------------------------------------------------------------------------------
 CONTACTO
 --------------------------------------------------------------------------------
-Manuel Báez
-manubaez@ucm.es
-m.baez@igeo.ucm-csic.es
+
+Manuel Báez de Pablo
+
+Correo electrónico:
+- manubaez@ucm.es
+- m.baez@igeo.ucm-csic.es
